@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sri Finds - Online Shopping</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>🛍️ Sri Finds</h1>
+        <p>Your Favourite Shopping Place</p>
+        <div class="cart">🛒 Cart: <span id="cart-count">0</span></div>
+    </header>
+
+    <section class="welcome">
+        <h2>Welcome to Sri Finds!</h2>
+        <p>Discover something beautiful today 💗</p>
+    </section>
+
+    <h2 class="section-title">Our Products</h2>
+
+    <section class="products">
+
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=600&q=80" alt="Stylish handbag">
+            <h3>Stylish Handbag</h3>
+            <p class="price">₹599</p>
+            <button onclick="addToCart()">Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1524805444758-089113d48a6d?auto=format&fit=crop&w=600&q=80" alt="Fashion watch">
+            <h3>Fashion Watch</h3>
+            <p class="price">₹799</p>
+            <button onclick="addToCart()">Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=600&q=80" alt="Red sports shoe">
+            <h3>Running Shoes</h3>
+            <p class="price">₹999</p>
+            <button onclick="addToCart()">Add to Cart</button>
+        </div>
+
+    </section>
+
+    <footer>
+        <p>© 2026 Sri Finds | Happy Shopping 💗</p>
+    </footer>
+
+    <script>
+        let cartCount = 0;
+
+        function addToCart() {
+            cartCount++;
+            document.getElementById("cart-count").textContent = cartCount;
+            alert("Product added to cart!");
+        }
+    </script>
+
+</body>
+</html>
